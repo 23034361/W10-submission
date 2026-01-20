@@ -160,7 +160,7 @@ const HomeScreen = ({ navigation }) => {
 
 export default HomeScreen;
 
-// styles unchanged
+// styles unchange
 const styles = StyleSheet.create({
   container: {
     flex: 1,
